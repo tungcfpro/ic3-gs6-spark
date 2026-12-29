@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tungcfpro.github.io/ic3-gs6-spark/sitemap.xml
